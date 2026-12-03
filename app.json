@@ -1,0 +1,1 @@
+{"site": "https://rustil.vercel.app", "sites": ["https://sifat-rt.vercel.app"], "note": "The desktop app opens the first address that works. Change this file to move the app to a new domain (add the domain to Firebase authorized domains first)."}
